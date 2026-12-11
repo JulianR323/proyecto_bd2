@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Reseñas de Clientes — MiTienda Tech</title>
 
-    <!-- Fuente moderna -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
@@ -16,23 +15,20 @@
 </head>
 
 <body>
-    <!-- ===== BARRA DE NAVEGACIÓN MEJORADA (NAVBAR) ===== -->
     <header class="navbar">
         <div class="contenedor nav-contenido">
-            <a href="index.html" class="logo">
-                <span class="logo-icono">&#9889;</span>
+            <a href="index.html" class="logo" aria-label="Mi Tienda, ir al inicio">
                 Mi<strong>Tienda</strong><span class="logo-badge">Tech</span>
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" aria-label="Navegación principal">
                 <a href="index.html">Inicio</a>
                 <a href="productos.html">Productos</a>
-                <a href="resenas.html" class="activo">Reseñas</a>
+                <a href="resenas.html" class="activo" aria-current="page">Reseñas</a>
                 <a href="contacto.html">Contacto</a>
             </nav>
         </div>
     </header>
 
-    <!-- ===== CONTENIDO PRINCIPAL ===== -->
     <main class="contenedor">
         <div class="encabezado-principal">
             <h1>Reseñas y Opiniones de Clientes</h1>
@@ -40,12 +36,10 @@
         </div>
 
         <div class="panel-tienda">
-            <!-- SECCIÓN 1: Formulario CRUD de Reseñas -->
             <section class="tarjeta" id="registroResena">
                 <h2 id="tituloFormularioResena">Registrar Reseña</h2>
 
                 <form id="formularioResena">
-                    <!-- Campo oculto para almacenar el identificador en caso de edición -->
                     <input type="hidden" id="resenaId" value="" />
 
                     <div class="campo">
@@ -99,17 +93,14 @@
                 </form>
             </section>
 
-            <!-- SECCIÓN 2: Lista de Reseñas -->
             <section class="tarjeta" id="seccionListaResenas">
                 <h2>Opiniones Publicadas</h2>
                 <div id="listaResenas" class="lista-resenas">
-                    <!-- Las reseñas se cargan dinámicamente desde app.js -->
                 </div>
             </section>
         </div>
     </main>
 
-    <!-- ===== PIE DE PÁGINA (FOOTER) ===== -->
     <footer class="footer">
         <div class="contenedor footer-contenido">
             <p>&copy; 2026 MiTienda Tech — Opiniones y Calificaciones de Clientes.</p>

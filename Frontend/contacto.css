@@ -1,37 +1,48 @@
 .contenido-contacto {
-    padding-top: 40px;
-    padding-bottom: 40px;
+    width: min(860px, calc(100% - 40px));
 }
 
-.tarjeta-contacto {
-    max-width: 700px;
-    margin: 0 auto 35px;
+.contenido-contacto .tarjeta-contacto {
+    margin-bottom: 28px;
 }
 
-.tarjeta-contacto h2 {
-    margin-bottom: 18px;
+.tarjeta-contacto:first-of-type {
+    position: relative;
+    overflow: hidden;
+}
+
+.tarjeta-contacto:first-of-type::before {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    top: -90px;
+    right: -45px;
+    border: 28px solid rgba(237, 174, 73, 0.2);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
 .tarjeta-contacto textarea {
-    width: 100%;
+    min-height: 150px;
+}
+
+.tarjeta-contacto .btn-contacto {
+    width: fit-content;
+    min-width: 190px;
 }
 
 .lista-contactos {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    gap: 14px;
 }
 
-.mensaje-contacto {
-    padding: 10px 0;
-    border-bottom: 1px solid #e2e8f0;
-}
+@media (max-width: 680px) {
+    .contenido-contacto {
+        width: min(100% - 24px, 860px);
+    }
 
-.mensaje-contacto p {
-    overflow-wrap: anywhere;
-}
-
-.mensaje-contacto .fecha-contacto {
-    margin: 4px 0;
-    font-size: 0.85rem;
-    color: #64748b;
+    .tarjeta-contacto .btn-contacto {
+        width: 100%;
+    }
 }
